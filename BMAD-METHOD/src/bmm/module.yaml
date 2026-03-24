@@ -2,6 +2,8 @@ code: bmm
 name: "BMad Method Agile-AI Driven-Development"
 description: "AI-driven agile development framework"
 default_selected: true # This module will be selected by default for new installations
+default_workflow: "sdlc-delivery"
+
 
 # Variables from Core Config inserted:
 ## user_name
